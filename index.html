@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Tiket</title>
+   <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">E-Ticket myFILM</h1>
+        <nav>
+            <a href="#" onclick="showSection('homepage')">Home</a>
+            <a href="#" onclick="showSection('films')">Film</a>
+            <a href="#" onclick="showSection('contact')">Contact</a>
+        </nav>
+    </header>
+
+    <section id="homepage" class="section active">
+        <div class="content">
+            <h2>Selamat Datang Di myFILM </h2>
+            <p>Nikmati pengalaman bioskop dengan tiket mudah dan cepat.</p>
+            <button class="btn" onclick="showSection('films')">Pesan Ticket Sekarang</button>
+        </div>
+    </section>
+
+    <section id="films" class="section">
+        <h2>Film Populer</h2>
+        <div class="film-list">
+            <div class="film-card" onclick="showDetail('film1')">
+                <img src="/image/jumbo.jpg" alt="Film 1">
+                <h3>Jumbo</h3>
+                <p>Pricelist</p>
+                <p>Reguler - Rp.50.000</p>
+                <p>VIP - Rp.75.000</p>
+            </div>
+            <div class="film-card" onclick="showDetail('film2')">
+                <img src="/image/sore.jpg" alt="Film 2">
+                <h3>Sore</h3>
+                <p>Pricelist</p>
+                <p>Reguler - Rp.50.000</p>
+                <p>VIP - Rp.75.000</p>
+            </div>
+            <div class="film-card" onclick="showDetail('Film3')">
+                <img src="/image/terakhir.jpg" alt="Film 3">
+                <h3>Sampai Titik Terakhir</h3>
+                <p>Pricelist</p>
+                <p>Reguler - Rp.50.000</p>
+                <p>VIP - Rp.75.000</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Hubungi Kami</h2>
+        <form>
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Nomor WA" required>
+            <button class="btn" type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Ikuti Kami:</p>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Shopee</a>
+    </footer>
+
+    <!-- link main js -->
+    <script src="/main.js"></script>
+</body>
+</html>
